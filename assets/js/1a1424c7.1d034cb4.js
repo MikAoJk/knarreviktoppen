@@ -1,0 +1,1 @@
+"use strict";(Array.isArray(globalThis.webpackChunkknarreviktoppen)?globalThis.webpackChunkknarreviktoppen:globalThis.webpackChunkknarreviktoppen=[]).push([[5434],{6119(a){a.exports=JSON.parse('{"metadata":{"permalink":"/","page":1,"postsPerPage":10,"totalPages":4,"totalCount":31,"nextPage":"/page/2","blogDescription":"Blog","blogTitle":"Blog"}}')}}]);

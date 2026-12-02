@@ -1,0 +1,1 @@
+"use strict";(Array.isArray(globalThis.webpackChunkknarreviktoppen)?globalThis.webpackChunkknarreviktoppen:globalThis.webpackChunkknarreviktoppen=[]).push([[1903],{1912(a){a.exports=JSON.parse('{"blogBasePath":"/","blogTitle":"Blog","authorsListPath":"/authors"}')}}]);
